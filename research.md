@@ -46,6 +46,11 @@ grouped: true
 
 ## Work in Progress
 **"Prospective and Retrospective Valuation of Financial Information"** with [Yves Le Yaouanq](https://sites.google.com/view/yvesleyaouanq){:target="_blank"}{:.no-mark-external} and [Peter Schwardmann](https://sites.google.com/site/peterschwardmann/home){:target="_blank"}{:.no-mark-external} <em> (preliminary draft available on request) </em>
+<details>
+<summary><small>Abstract</small></summary>
+<small>Valuing information rationally requires forming correct beliefs about its usefulness. We develop an experimental method that measures a decision-maker's perception of the instrumental value of naturalistic information, both retrospectively (for realized signals) and prospectively (for unrealized signals). While rationality prescribes that ex-ante and ex-post assessments coincide on average, a difference reveals that individuals mis-appreciate the usefulness of unknown information. Our experimental design builds on this elicitation to analyze retail investors' demand for analyst forecasts and their capacity to interpret the information within.
+</small>
+</details>
 
 
 ## Pre-PhD Publications
